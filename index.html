@@ -19,7 +19,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
-@media (pointer:fine){body,a,button{cursor:none}}
+
 .ph{position:fixed;top:0;left:0;width:2px;height:44px;background:var(--lime);pointer-events:none;z-index:99;transform:translate(-50%,-50%);mix-blend-mode:difference;transition:height .2s}
 .ph::before{content:"";position:absolute;top:-8px;left:-6px;border:7px solid transparent;border-top:9px solid var(--lime)}
 .ph.big{height:80px}
@@ -240,6 +240,7 @@ a.card{text-decoration:none;display:block}
 .lb-bar a{color:#e7b3a6;font-weight:700}
 .lb-bar button{min-height:44px;padding:0 16px;background:none;color:#efe6d4;border:1px solid #ffffff44;border-radius:99px;cursor:pointer}
 
+.tl,.tc,.ph{display:none !important}
 </style>
 </head>
 <body>
